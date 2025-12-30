@@ -11,3 +11,11 @@ git status
 
 git remote add origin "link"
 git remote -v ===> to check if it has been connected or not
+
+
+git branching===>
+git branch
+
+
+git branch newfeature
+git checkout newfeature => to select any particular branch
